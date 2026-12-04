@@ -1,0 +1,44 @@
+name: Drakomanico - Render Animated Banner
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "assets/drakomanico-banner.svg"
+      - "scripts/render_banner.py"
+      - ".github/workflows/render-banner.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render-gif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Prepare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install rendering libraries
+        run: python -m pip install "Pillow>=11,<13" "CairoSVG>=2.7,<3"
+      - name: Render GIF from animated SVG
+        run: python scripts/render_banner.py
+      - name: Commit GIF if changed
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/drakomanico-banner.gif
+          if ! git diff --cached --quiet; then
+            git commit -m "build(profile): update generated animated GIF"
+            git push
+          else
+            echo "GIF unchanged"
+          fi
