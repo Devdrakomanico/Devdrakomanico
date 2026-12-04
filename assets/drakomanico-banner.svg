@@ -1,59 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="DRAKOMANICO - Desenvolvedor por profissão, criador por paixão">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Drakomanico, banner com cinco cenas: identidade, front-end, inteligência artificial, desenvolvimento de jogos e Academy">
 <defs>
-  <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090712"/><stop offset=".47" stop-color="#170d23"/><stop offset="1" stop-color="#170611"/></linearGradient>
-  <radialGradient id="left" cx="23%" cy="48%" r="51%"><stop offset="0" stop-color="#8b143f" stop-opacity=".40"/><stop offset=".68" stop-color="#5b175e" stop-opacity=".13"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
-  <radialGradient id="right" cx="95%" cy="15%" r="70%"><stop offset="0" stop-color="#85235c" stop-opacity=".27"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
-  <linearGradient id="scarlet" x1="0" x2="1"><stop offset="0" stop-color="#fc345a"/><stop offset=".54" stop-color="#e44e9b"/><stop offset="1" stop-color="#a16eff"/></linearGradient>
-  <linearGradient id="stroke" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ff4667"/><stop offset="1" stop-color="#8449ca"/></linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M 36 0 L 0 0 0 36" fill="none" stroke="#bb5a9e" stroke-opacity=".12" stroke-width="1"/></pattern>
-  <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
-  <style>
-    @keyframes breathe {0%,100%{opacity:.48;transform:scale(.99)}50%{opacity:1;transform:scale(1.015)}}
-    @keyframes energy {0%{stroke-dashoffset:780}100%{stroke-dashoffset:0}}
-    @keyframes blink {0%,46%,53%,100%{opacity:1}48%,51%{opacity:.12}}
-    @keyframes float {0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-    @keyframes shimmer {0%,100%{opacity:.45}50%{opacity:1}}
-    .dragon {animation:float 7s ease-in-out infinite}
-    .energy {stroke-dasharray:150 630;animation:energy 9s linear infinite}
-    .pulse {transform-origin:210px 170px;animation:breathe 5.8s ease-in-out infinite}
-    .cursor {animation:blink 1.4s step-end infinite}
-    .spark {animation:shimmer 3s ease-in-out infinite}
-  </style>
+ <linearGradient id="base" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#080913"/><stop offset=".5" stop-color="#1b0d23"/><stop offset="1" stop-color="#120713"/></linearGradient>
+ <linearGradient id="title" x1="0" x2="1"><stop stop-color="#f85a82"/><stop offset=".6" stop-color="#e269ae"/><stop offset="1" stop-color="#b4a1fb"/></linearGradient>
+ <linearGradient id="brim" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f33d6c"/><stop offset=".5" stop-color="#b24eb9"/><stop offset="1" stop-color="#6c51d1"/></linearGradient>
+ <radialGradient id="fire"><stop stop-color="#b41b4f" stop-opacity=".4"/><stop offset="1" stop-color="#561050" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="37" height="37" patternUnits="userSpaceOnUse"><path d="M 37 0 H 0 V 37" fill="none" stroke="#d870a9" stroke-opacity=".12" stroke-width="1"/></pattern>
+ <style>
+ @keyframes sc0{0%,16%{opacity:1;transform:translateY(0)}20%,96%{opacity:0;transform:translateY(-6px)}100%{opacity:1;transform:translateY(0)}}.sc0{animation:sc0 25s ease-in-out infinite;opacity:1}
+@keyframes sc1{0%,17%{opacity:0;transform:translateY(9px)}20%,36%{opacity:1;transform:translateY(0)}40%,100%{opacity:0;transform:translateY(-8px)}}.sc1{animation:sc1 25s ease-in-out infinite;opacity:0}
+@keyframes sc2{0%,37%{opacity:0;transform:translateY(9px)}40%,56%{opacity:1;transform:translateY(0)}60%,100%{opacity:0;transform:translateY(-8px)}}.sc2{animation:sc2 25s ease-in-out infinite;opacity:0}
+@keyframes sc3{0%,57%{opacity:0;transform:translateY(9px)}60%,76%{opacity:1;transform:translateY(0)}80%,100%{opacity:0;transform:translateY(-8px)}}.sc3{animation:sc3 25s ease-in-out infinite;opacity:0}
+@keyframes sc4{0%,77%{opacity:0;transform:translateY(9px)}80%,96%{opacity:1;transform:translateY(0)}100%,100%{opacity:0;transform:translateY(-8px)}}.sc4{animation:sc4 25s ease-in-out infinite;opacity:0}
+ @keyframes spin{to{transform:rotate(360deg)}}.spin{transform-origin:1015px 164px;animation:spin 15s linear infinite}
+ @keyframes throb{0%,100%{opacity:.6}50%{opacity:1}}.twinkle{animation:throb 2s ease-in-out infinite}
+ @keyframes dash{to{stroke-dashoffset:-570}}.dash{stroke-dasharray:90 480;animation:dash 11s linear infinite}
+ @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}.sigil{animation:drift 6s ease-in-out infinite}
+ @media (prefers-reduced-motion:reduce){.sc0{opacity:1!important;animation:none!important}.sc1,.sc2,.sc3,.sc4{opacity:0!important;animation:none!important}.spin,.twinkle,.dash,.sigil{animation:none!important}}
+ </style>
 </defs>
-<rect width="1200" height="340" rx="22" fill="url(#back)"/>
-<rect width="1200" height="340" rx="22" fill="url(#left)"/>
-<rect width="1200" height="340" rx="22" fill="url(#right)"/>
+<rect width="1200" height="340" rx="22" fill="url(#base)"/>
 <rect width="1200" height="340" rx="22" fill="url(#grid)"/>
-<rect x="8" y="8" width="1184" height="324" rx="18" fill="none" stroke="#8c3b75" stroke-opacity=".55" stroke-width="1.5"/>
-<path d="M 0 291 L 110 291 L 144 319 L 750 319" fill="none" stroke="#a2275c" stroke-opacity=".35" stroke-width="2"/>
-<path d="M 510 21 L 1060 21 L 1091 43 L 1200 43" fill="none" stroke="#8e407f" stroke-opacity=".35" stroke-width="2"/>
-<g class="pulse">
- <circle cx="210" cy="170" r="119" fill="none" stroke="#71254d" stroke-width="25" stroke-opacity=".28"/>
- <circle cx="210" cy="170" r="123" fill="none" stroke="url(#stroke)" stroke-opacity=".65" stroke-width="2"/>
- <circle cx="210" cy="170" r="103" fill="none" stroke="#b94b8e" stroke-opacity=".18" stroke-width="1" stroke-dasharray="3 9"/>
+<ellipse cx="193" cy="167" rx="338" ry="296" fill="url(#fire)"/>
+<rect x="9" y="9" width="1182" height="322" rx="17" fill="none" stroke="#89416f" stroke-opacity=".67" stroke-width="1.5"/>
+<path d="M 0 305 H 110 L 150 330 H 1180" fill="none" stroke="#783558" stroke-width="2"/>
+<path d="M 350 20 H 1100 L 1148 51 H 1200" fill="none" stroke="#6a356d" stroke-width="2"/>
+<g class="sigil">
+ <circle cx="181" cy="167" r="128" fill="none" stroke="#762348" stroke-width="23" stroke-opacity=".25"/>
+ <circle cx="181" cy="167" r="119" fill="none" stroke="url(#brim)" stroke-width="3" stroke-opacity=".86"/>
+ <circle cx="181" cy="167" r="108" fill="none" stroke="#bb61ad" stroke-width="1.2" stroke-dasharray="4 8" stroke-opacity=".34"/>
+ <path d="M 98 243 C 49 201 67 114 130 82 C 179 56 248 79 274 110 C 232 86 203 94 173 109 C 133 102 98 135 98 169 C 99 211 139 245 181 245" fill="none" stroke="#cf2b57" stroke-width="13" stroke-linecap="round" stroke-opacity=".45"/>
+ <path d="M 98 243 C 49 201 67 114 130 82 C 179 56 248 79 274 110 C 232 86 203 94 173 109 C 133 102 98 135 98 169 C 99 211 139 245 181 245" fill="none" stroke="#ff5385" stroke-width="5" stroke-linecap="round" class="dash"/>
+ <path d="M 133 137 L 158 115 L 173 91 L 186 116 L 222 104 L 217 127 L 268 124 L 251 145 L 282 154 L 253 160 L 229 155 L 213 179 L 193 160 L 168 187 L 160 163 L 139 167 L 153 144 Z" fill="#ed3c73"/>
+ <path d="M 152 148 L 191 133 L 214 137 L 252 136 L 228 149 L 212 155 L 194 147 L 179 161 Z" fill="#170f20"/>
+ <circle cx="224" cy="131" r="4" fill="#fff1f4"/>
+ <path d="M 133 195 Q 177 228 237 197 Q 217 249 173 253" fill="none" stroke="#a35acb" stroke-width="7" stroke-linecap="round"/>
 </g>
-<g class="dragon">
- <path d="M 109 234 C 58 187 84 104 148 77 C 208 49 261 76 278 102 C 252 87 218 86 197 102 C 151 92 118 122 117 166 C 115 210 155 245 210 254 C 174 267 137 257 109 234 Z" fill="#71102b" fill-opacity=".42" stroke="#e33862" stroke-width="3"/>
- <path class="energy" d="M 109 234 C 58 187 84 104 148 77 C 208 49 261 76 278 102 C 252 87 218 86 197 102 C 151 92 118 122 117 166 C 115 210 155 245 210 254" fill="none" stroke="#fa5985" stroke-width="6" stroke-linecap="round" filter="url(#glow)"/>
- <path d="M 154 113 L 187 103 L 206 80 L 217 103 L 244 87 L 244 111 L 278 112 L 261 131 L 300 135 L 274 149 L 255 154 L 236 144 L 228 173 L 200 154 L 187 184 L 170 162 L 147 163 L 161 145 Z" fill="#da2858"/>
- <path d="M 172 143 L 208 121 L 232 128 L 260 124 L 241 137 L 228 145 L 208 141 L 195 153 Z" fill="#100b1c"/>
- <path d="M 252 138 L 282 142 L 262 149 L 249 145 Z" fill="#f46a7f"/>
- <circle cx="232" cy="121" r="3" fill="#fff4ee"/>
- <path d="M 146 186 C 164 210 210 225 253 208 C 248 243 211 263 180 250" fill="none" stroke="#a747bf" stroke-opacity=".82" stroke-width="6" stroke-linecap="round"/>
-</g>
-<circle cx="85" cy="68" r="2.5" fill="#f971ad" class="spark"/>
-<circle cx="319" cy="265" r="2.5" fill="#c788fa" class="spark"/>
-<circle cx="1075" cy="81" r="2" fill="#fe7bb4" class="spark"/>
-<circle cx="1145" cy="255" r="2.5" fill="#b95ff2" class="spark"/>
-<rect x="366" y="56" rx="13" width="256" height="27" fill="#371733" stroke="#9c356f" stroke-opacity=".55"/>
-<circle cx="384" cy="69" r="5" fill="#66d9b4" class="spark"/>
-<text x="399" y="74" fill="#e8badb" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">DEV PROFILE / BRASIL</text>
-<text x="363" y="166" fill="url(#scarlet)" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="76" letter-spacing="1.3">DRAKOMANICO</text>
-<path d="M 370 190 H 1093" stroke="url(#stroke)" stroke-width="3" stroke-linecap="round"/>
-<text x="370" y="229" fill="#eee4f1" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" letter-spacing="1.2">DESENVOLVIMENTO  ·  IA  ·  AUTOMAÇÃO  ·  JOGOS</text>
-<text x="370" y="275" fill="#d5b1ce" font-family="Consolas, Menlo, monospace" font-size="20">&gt; Transformando ideias em mundos digitais</text>
-<rect x="878" y="254" width="3" height="24" rx="1.5" fill="#fa6aa7" class="cursor"/>
-<rect x="367" y="296" width="232" height="6" rx="3" fill="#57253e"/>
-<rect x="367" y="296" width="144" height="6" rx="3" fill="#e0417b" class="spark"/>
-<text x="954" y="304" fill="#ae86b4" font-family="Consolas, Menlo, monospace" font-size="14">EST. 2026</text>
+<rect x="876" y="78" width="278" height="187" rx="17" fill="#100d1e" fill-opacity=".72" stroke="#8d3e91" stroke-opacity=".45" stroke-width="2"/>
+<rect x="868" y="70" width="294" height="202" rx="22" fill="none" stroke="#a250a3" stroke-opacity=".19"/>
+<path d="M 350 297 H 1181" stroke="#6b2c69" stroke-width="2" stroke-opacity=".5"/>
+<rect x="365" y="313" width="88" height="4" rx="2" fill="#4e294b"/><rect x="457" y="313" width="88" height="4" rx="2" fill="#4e294b"/><rect x="549" y="313" width="88" height="4" rx="2" fill="#4e294b"/><rect x="641" y="313" width="88" height="4" rx="2" fill="#4e294b"/><rect x="733" y="313" width="88" height="4" rx="2" fill="#4e294b"/>
+<g class="sc0" >
+ <rect x="363" y="47" rx="14" width="232" height="29" fill="#2b1831" stroke="#f34d7c" stroke-opacity=".65"/>
+ <circle cx="381" cy="61" r="5" fill="#f34d7c" class="twinkle"/>
+ <text x="395" y="66" fill="#f3d7ec" font-size="15" font-family="Arial, sans-serif" letter-spacing="2">01 / IDENTIDADE</text>
+ <text x="363" y="150" fill="url(#title)" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="75" letter-spacing=".1">DRAKOMANICO</text>
+ <path d="M 368 169 H 833" fill="none" stroke="#f34d7c" stroke-width="3"/>
+ <text x="367" y="212" fill="#f2e7f4" font-size="23" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="1">DESENVOLVEDOR POR PROFISSÃO</text>
+ <text x="368" y="245" fill="#d5bcd9" font-size="18" font-family="Consolas,monospace">CRIADOR POR PAIXÃO</text>
+ <text x="367" y="289" fill="#f34d7c" font-size="16" font-family="Consolas,monospace">● 01 / 05</text>
+ <g>
+ <circle cx="1015" cy="164" r="58" fill="none" stroke="#ef3d7e" stroke-width="3" stroke-dasharray="6 10" class="spin"/>
+ <circle cx="1015" cy="164" r="45" fill="#220f2d" stroke="#ac4188" stroke-width="1"/>
+ <path d="M 992 176 Q 979 150 1002 132 L 1013 142 L 1035 134 L 1027 149 L 1042 152 L 1022 158 L 1014 174 L 1009 164 Z" fill="#ef4779"/>
+ <text x="1015" y="239" fill="#ebc8e5" text-anchor="middle" font-family="monospace" font-size="12">CRIATIVIDADE.EXE</text></g>
+ <rect x="365" y="313" width="88" height="4" rx="2" fill="#f34d7c"/>
+ </g>
+<g class="sc1" opacity="0">
+ <rect x="363" y="47" rx="14" width="232" height="29" fill="#2b1831" stroke="#bd73f6" stroke-opacity=".65"/>
+ <circle cx="381" cy="61" r="5" fill="#bd73f6" class="twinkle"/>
+ <text x="395" y="66" fill="#f3d7ec" font-size="15" font-family="Arial, sans-serif" letter-spacing="2">02 / EXPERIÊNCIAS</text>
+ <text x="363" y="150" fill="url(#title)" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="62" letter-spacing=".1">FRONT-END &amp; UI</text>
+ <path d="M 368 169 H 833" fill="none" stroke="#bd73f6" stroke-width="3"/>
+ <text x="367" y="212" fill="#f2e7f4" font-size="23" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="1">INTERFACES, DESIGN E INTERAÇÃO</text>
+ <text x="368" y="245" fill="#d5bcd9" font-size="18" font-family="Consolas,monospace">TRANSFORMANDO IDEIAS EM PRODUTOS</text>
+ <text x="367" y="289" fill="#bd73f6" font-size="16" font-family="Consolas,monospace">● 02 / 05</text>
+ <g>
+ <rect x="914" y="105" width="204" height="119" rx="11" fill="#0d1428" stroke="#9161d4" stroke-width="2"/>
+ <rect x="914" y="105" width="204" height="25" rx="9" fill="#352148"/>
+ <circle cx="931" cy="117" r="4" fill="#fd6f8c"/><circle cx="946" cy="117" r="4" fill="#f8bf6a"/><circle cx="961" cy="117" r="4" fill="#8adaae"/>
+ <rect x="928" y="145" width="63" height="61" rx="5" fill="#54306f" stroke="#b971d9"/><path d="M 939 176 L 949 166 L 959 177 L 978 155" fill="none" stroke="#ff8bae" stroke-width="3"/>
+ <rect x="1000" y="147" width="91" height="7" rx="3" fill="#9573ba"/><rect x="1000" y="164" width="65" height="7" rx="3" fill="#f487c3"/><rect x="1000" y="181" width="80" height="7" rx="3" fill="#686bae"/>
+ <rect x="1000" y="199" width="46" height="12" rx="5" fill="#a15dd4" class="twinkle"/></g>
+ <rect x="457" y="313" width="88" height="4" rx="2" fill="#bd73f6"/>
+ </g>
+<g class="sc2" opacity="0">
+ <rect x="363" y="47" rx="14" width="232" height="29" fill="#2b1831" stroke="#6ecee6" stroke-opacity=".65"/>
+ <circle cx="381" cy="61" r="5" fill="#6ecee6" class="twinkle"/>
+ <text x="395" y="66" fill="#f3d7ec" font-size="15" font-family="Arial, sans-serif" letter-spacing="2">03 / INTELIGÊNCIA</text>
+ <text x="363" y="150" fill="url(#title)" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="62" letter-spacing=".1">IA &amp; AUTOMAÇÃO</text>
+ <path d="M 368 169 H 833" fill="none" stroke="#6ecee6" stroke-width="3"/>
+ <text x="367" y="212" fill="#f2e7f4" font-size="23" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="1">PROCESSOS MAIS INTELIGENTES</text>
+ <text x="368" y="245" fill="#d5bcd9" font-size="18" font-family="Consolas,monospace">TECNOLOGIA A FAVOR DA CRIATIVIDADE</text>
+ <text x="367" y="289" fill="#6ecee6" font-size="16" font-family="Consolas,monospace">● 03 / 05</text>
+ <g>
+ <path d="M 944 138 L 1011 111 L 1085 142 L 1046 203 L 972 207 Z" fill="none" stroke="#407b96" stroke-width="2" stroke-dasharray="5 6"/>
+ <path d="M 944 138 L 1011 170 L 1085 142 M 1011 170 L 1046 203 M 1011 170 L 1011 111 M 944 138 L 972 207" fill="none" stroke="#67d8e6" stroke-width="3"/>
+ <circle cx="944" cy="138" r="8" fill="#153746" stroke="#b7eff0" stroke-width="2" class="twinkle"/><circle cx="1011" cy="111" r="8" fill="#153746" stroke="#b7eff0" stroke-width="2" class="twinkle"/><circle cx="1085" cy="142" r="8" fill="#153746" stroke="#b7eff0" stroke-width="2" class="twinkle"/><circle cx="1046" cy="203" r="8" fill="#153746" stroke="#b7eff0" stroke-width="2" class="twinkle"/><circle cx="972" cy="207" r="8" fill="#153746" stroke="#b7eff0" stroke-width="2" class="twinkle"/><circle cx="1011" cy="170" r="12" fill="#95e5f0" stroke="#b7eff0" stroke-width="2" class="twinkle"/>
+ <text x="1016" y="248" text-anchor="middle" font-size="13" font-family="monospace" fill="#b9dce7">INPUT &gt; IA &gt; BUILD</text>
+ </g>
+ <rect x="549" y="313" width="88" height="4" rx="2" fill="#6ecee6"/>
+ </g>
+<g class="sc3" opacity="0">
+ <rect x="363" y="47" rx="14" width="232" height="29" fill="#2b1831" stroke="#f38e64" stroke-opacity=".65"/>
+ <circle cx="381" cy="61" r="5" fill="#f38e64" class="twinkle"/>
+ <text x="395" y="66" fill="#f3d7ec" font-size="15" font-family="Arial, sans-serif" letter-spacing="2">04 / UNIVERSOS</text>
+ <text x="363" y="150" fill="url(#title)" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="55" letter-spacing=".1">GAME DEVELOPMENT</text>
+ <path d="M 368 169 H 833" fill="none" stroke="#f38e64" stroke-width="3"/>
+ <text x="367" y="212" fill="#f2e7f4" font-size="23" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="1">MECÂNICAS, COMBATE E IMAGINAÇÃO</text>
+ <text x="368" y="245" fill="#d5bcd9" font-size="18" font-family="Consolas,monospace">DO PROTÓTIPO À EXPERIÊNCIA</text>
+ <text x="367" y="289" fill="#f38e64" font-size="16" font-family="Consolas,monospace">● 04 / 05</text>
+ <g>
+ <rect x="928" y="125" width="177" height="99" rx="42" fill="#281528" stroke="#e58c66" stroke-width="3" transform="rotate(-8 1017 175)"/>
+ <path d="M 960 175 h37 M 978 156 v38" stroke="#f2a37c" stroke-width="9" stroke-linecap="round"/>
+ <circle cx="1050" cy="163" r="7" fill="#d96ea6"/><circle cx="1071" cy="185" r="7" fill="#bd8bf0"/>
+ <circle cx="1073" cy="151" r="5" fill="#fff0b0"/><circle cx="1050" cy="197" r="5" fill="#82d9c6"/>
+ <text x="1016" y="246" text-anchor="middle" font-size="13" font-family="monospace" fill="#e9b6a0">INSERT COIN • START</text></g>
+ <rect x="641" y="313" width="88" height="4" rx="2" fill="#f38e64"/>
+ </g>
+<g class="sc4" opacity="0">
+ <rect x="363" y="47" rx="14" width="232" height="29" fill="#2b1831" stroke="#bde37a" stroke-opacity=".65"/>
+ <circle cx="381" cy="61" r="5" fill="#bde37a" class="twinkle"/>
+ <text x="395" y="66" fill="#f3d7ec" font-size="15" font-family="Arial, sans-serif" letter-spacing="2">05 / APRENDIZADO</text>
+ <text x="363" y="150" fill="url(#title)" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="49" letter-spacing=".1">DRAKOMANICO ACADEMY</text>
+ <path d="M 368 169 H 833" fill="none" stroke="#bde37a" stroke-width="3"/>
+ <text x="367" y="212" fill="#f2e7f4" font-size="23" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="1">APRENDER É SUBIR DE NÍVEL</text>
+ <text x="368" y="245" fill="#d5bcd9" font-size="18" font-family="Consolas,monospace">TRILHAS, DESAFIOS E EVOLUÇÃO</text>
+ <text x="367" y="289" fill="#bde37a" font-size="16" font-family="Consolas,monospace">● 05 / 05</text>
+ <g>
+ <rect x="921" y="112" width="191" height="128" rx="12" fill="#17261f" stroke="#9ccc76" stroke-width="2"/>
+ <text x="938" y="137" font-family="monospace" font-size="14" fill="#c7e9a8">PLAYER: DEV</text>
+ <text x="938" y="168" font-family="monospace" font-weight="bold" font-size="24" fill="#e8f4c1">LVL 01 / ∞</text>
+ <rect x="936" y="183" width="159" height="13" rx="6" fill="#3c5443"/>
+ <rect x="936" y="183" width="111" height="13" rx="6" fill="#aedc77" class="twinkle"/>
+ <text x="938" y="221" font-family="monospace" font-size="13" fill="#d5ecc2">XP + CRIATIVIDADE</text></g>
+ <rect x="733" y="313" width="88" height="4" rx="2" fill="#bde37a"/>
+ </g>
+<text x="1047" y="306" fill="#aa8fae" font-size="12" font-family="Consolas,monospace">PROFILE / BR</text>
 </svg>
