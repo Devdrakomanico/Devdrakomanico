@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/drakomanico-banner.svg" alt="DRAKOMANICO: banner animado em vermelho e roxo, com emblema dracônico" width="100%" />
+<img src="./assets/drakomanico-banner.gif" alt="Drakomanico: GIF com cinco cenas alternando entre identidade, front-end, IA, jogos e Academy" width="100%" />
 
 ### 🐉 Desenvolvedor por profissão. Criador por paixão.
 
