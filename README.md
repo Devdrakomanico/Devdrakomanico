@@ -10,7 +10,7 @@
 
 *Programar é uma ferramenta. Desenvolver é transformar conhecimento em soluções.*
 
-[📚 Academy](https://github.com/Devdrakomanico/Drakomanico-Academy) · [🎮 YouTube](https://www.youtube.com/@drakomanico)
+[📚 Academy](https://github.com/Devdrakomanico/Drakomanico-Academy) · [🎮 YouTube](https://www.youtube.com/@drakomanico) · [📷 Instagram](https://www.instagram.com/drakomanico/)
 
 </div>
 
@@ -86,7 +86,7 @@ Cada projeto é uma demonstração de conhecimentos aplicados. O portfólio dist
 | [🌌 DIMENSIONAL — Crônicas da Ruptura](https://github.com/Devdrakomanico/Dimensions-Modpack) | Java, Forge, arquitetura modular, integração de mods e testes | Alpha / laboratório Beta |
 | ⚔️ Templários Kombat | Jogos 2D, sprites, lógica de combate, servidor local e rede | Desenvolvimento privado |
 | [🏰 Kingdoms Modpack](https://github.com/Devdrakomanico/Kingdoms-Modpack) | Projeto reservado, escopo a documentar | Inicial |
-| 🌐 Drakomanico Hub | Estratégia de integração de plataformas e comunidade | Planejamento |
+| 🌐 Drakomanico Hub | Conexão entre GitHub, YouTube, Instagram e portfólio | Em desenvolvimento |
 
 **Critérios da Forja:** propósito claro, tecnologias e decisões documentadas, instruções reproduzíveis quando disponíveis, estado real do projeto e limites conhecidos. Repositórios privados permanecem privados.
 
@@ -109,11 +109,11 @@ Utilizo IA como ferramenta de colaboração e aceleração, com revisão humana,
 - Explorar automação e fluxos de trabalho assistidos por IA.
 - Compartilhar conhecimento através de projetos educacionais e criativos.
 
-## 🌐 Contatos e comunidade
+## 🌐 Drakomanico Hub
 
-[GitHub](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico)
+[GitHub](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico) · [Instagram](https://www.instagram.com/drakomanico/)
 
-Para conversar sobre projetos, utilize os canais públicos da marca.
+Santuário Digital: portfólio em preparação para lançamento público.
 
 ---
 
