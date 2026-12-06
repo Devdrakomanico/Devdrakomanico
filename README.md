@@ -20,7 +20,7 @@
 
 Meu universo digital: projetos, competências, experiências interativas e criação tecnológica, reunidos em um portfólio bilíngue e responsivo.
 
-**Em preparação para o lançamento público.**
+**[🔮 Acessar o Santuário Digital](https://devdrakomanico.github.io/Devdrakomanico/)**
 
 ## 👾 Identidade
 
@@ -113,7 +113,7 @@ Utilizo IA como ferramenta de colaboração e aceleração, com revisão humana,
 
 [GitHub](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico) · [Instagram](https://www.instagram.com/drakomanico/)
 
-Santuário Digital: portfólio em preparação para lançamento público.
+[Santuário Digital | Portfólio](https://devdrakomanico.github.io/Devdrakomanico/)
 
 ---
 
