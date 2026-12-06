@@ -18,7 +18,9 @@
 
 ## 🔮 Santuário Digital | Portfólio web
 
-A versão 2.8 inclui um portfólio estático bilíngue, responsivo, com filtros de projetos, identidade visual, navegação por teclado, galeria de recursos visuais públicos e histórico de desenvolvimento. As artes conceituais estão identificadas e não representam gameplay homologado. Os recursos da galeria são carregados dos repositórios públicos via raw.githubusercontent.com; não há player externo incorporado ou serviços pagos.
+A versão 2.9 RC inclui um portfólio estático bilíngue, responsivo, com filtros de projetos, identidade visual, navegação por teclado, galeria de recursos visuais públicos e histórico de desenvolvimento. As artes conceituais estão identificadas e não representam gameplay homologado. Os recursos da galeria são carregados dos repositórios públicos via raw.githubusercontent.com; não há player externo incorporado ou serviços pagos.
+
+**Consagração do Santuário (2.9 RC):** revisão de lógica e estrutura, CSS/JS locais separados, CSP, foco no simulador, validação da conquista de API, controles de animação e pausa fora da tela. [Relatório e checklist de homologação](docs/SANCTUARY-2.9-RC.md). Testes reproduzíveis: `node tests/sanctuary-smoke.mjs` (DOM simulado; não substitui navegador real). Pages ainda desativado na revisão, lançamento público pendente.
 
 **Despertar do Dragão (2.8):** Vyrn, mascote vetorial original do Santuário, guia com quatro rotas e respostas bilíngues predefinidas, cinco conquistas vinculadas a interações, reinício da jornada e modo cinematográfico opcional. A jornada permanece em memória enquanto a página está aberta, sem armazenamento persistente, áudio automático ou chamadas de API. Navegação compacta no celular e respeito à preferência de movimento reduzido. Testes completos de navegador e publicação via Pages permanecem pendentes.
 
