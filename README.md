@@ -18,7 +18,9 @@
 
 ## 🔮 Santuário Digital | Portfólio web
 
-A versão 2.5 inclui um portfólio estático bilíngue, responsivo, com filtros de projetos, identidade visual, navegação por teclado, galeria de recursos visuais públicos e histórico de desenvolvimento. As artes conceituais estão identificadas e não representam gameplay homologado. Os recursos da galeria são carregados dos repositórios públicos via raw.githubusercontent.com; não há player externo incorporado ou serviços pagos.
+A versão 2.6 inclui um portfólio estático bilíngue, responsivo, com filtros de projetos, identidade visual, navegação por teclado, galeria de recursos visuais públicos e histórico de desenvolvimento. As artes conceituais estão identificadas e não representam gameplay homologado. Os recursos da galeria são carregados dos repositórios públicos via raw.githubusercontent.com; não há player externo incorporado ou serviços pagos.
+
+**Núcleo Vivo (2.6):** terminal simulado com comandos locais, desafio de três decisões de engenharia, diagrama de arquitetura interativo, validação fictícia de API e boletim editorial de projetos. Nenhum comando de sistema é executado; não há requisições de API, coleta de entradas ou avaliação oficial. O boletim não é atualizado em tempo real.
 
 - [Código do portfólio](index.html)
 - Para executar localmente: clone o repositório e abra `index.html` no navegador.
