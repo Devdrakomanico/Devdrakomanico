@@ -18,7 +18,9 @@
 
 ## 🔮 Santuário Digital | Portfólio web
 
-A versão 2.6 inclui um portfólio estático bilíngue, responsivo, com filtros de projetos, identidade visual, navegação por teclado, galeria de recursos visuais públicos e histórico de desenvolvimento. As artes conceituais estão identificadas e não representam gameplay homologado. Os recursos da galeria são carregados dos repositórios públicos via raw.githubusercontent.com; não há player externo incorporado ou serviços pagos.
+A versão 2.7 inclui um portfólio estático bilíngue, responsivo, com filtros de projetos, identidade visual, navegação por teclado, galeria de recursos visuais públicos e histórico de desenvolvimento. As artes conceituais estão identificadas e não representam gameplay homologado. Os recursos da galeria são carregados dos repositórios públicos via raw.githubusercontent.com; não há player externo incorporado ou serviços pagos.
+
+**Ascensão Digital (2.7):** metadados SEO, Open Graph, Twitter Card, favicon SVG, capa PNG 1200 × 630, sitemap, identidade visual individual dos cinco projetos, contagem dos filtros, navegação por teclado e botão para copiar o endereço previsto. As prévias sociais e a indexação dependem da publicação efetiva e dos mecanismos externos. Não há integração de publicação automática nas redes.
 
 **Núcleo Vivo (2.6):** terminal simulado com comandos locais, desafio de três decisões de engenharia, diagrama de arquitetura interativo, validação fictícia de API e boletim editorial de projetos. Nenhum comando de sistema é executado; não há requisições de API, coleta de entradas ou avaliação oficial. O boletim não é atualizado em tempo real.
 
