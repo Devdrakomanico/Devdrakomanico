@@ -18,20 +18,9 @@
 
 ## 🔮 Santuário Digital | Portfólio web
 
-A versão 2.9 RC inclui um portfólio estático bilíngue, responsivo, com filtros de projetos, identidade visual, navegação por teclado, galeria de recursos visuais públicos e histórico de desenvolvimento. As artes conceituais estão identificadas e não representam gameplay homologado. Os recursos da galeria são carregados dos repositórios públicos via raw.githubusercontent.com; não há player externo incorporado ou serviços pagos.
+Meu universo digital: projetos, competências, experiências interativas e criação tecnológica, reunidos em um portfólio bilíngue e responsivo.
 
-**Consagração do Santuário (2.9 RC):** revisão de lógica e estrutura, CSS/JS locais separados, CSP, foco no simulador, validação da conquista de API, controles de animação e pausa fora da tela. [Relatório e checklist de homologação](docs/SANCTUARY-2.9-RC.md). Testes reproduzíveis: `node tests/sanctuary-smoke.mjs` (DOM simulado; não substitui navegador real). Pages ainda desativado na revisão, lançamento público pendente.
-
-**Despertar do Dragão (2.8):** Vyrn, mascote vetorial original do Santuário, guia com quatro rotas e respostas bilíngues predefinidas, cinco conquistas vinculadas a interações, reinício da jornada e modo cinematográfico opcional. A jornada permanece em memória enquanto a página está aberta, sem armazenamento persistente, áudio automático ou chamadas de API. Navegação compacta no celular e respeito à preferência de movimento reduzido. Testes completos de navegador e publicação via Pages permanecem pendentes.
-
-**Ascensão Digital (2.7):** metadados SEO, Open Graph, Twitter Card, favicon SVG, capa PNG 1200 × 630, sitemap, identidade visual individual dos cinco projetos, contagem dos filtros, navegação por teclado e botão para copiar o endereço previsto. As prévias sociais e a indexação dependem da publicação efetiva e dos mecanismos externos. Não há integração de publicação automática nas redes.
-
-**Núcleo Vivo (2.6):** terminal simulado com comandos locais, desafio de três decisões de engenharia, diagrama de arquitetura interativo, validação fictícia de API e boletim editorial de projetos. Nenhum comando de sistema é executado; não há requisições de API, coleta de entradas ou avaliação oficial. O boletim não é atualizado em tempo real.
-
-- [Código do portfólio](index.html)
-- Para executar localmente: clone o repositório e abra `index.html` no navegador.
-- Para publicação gratuita: Settings → Pages → Deploy from a branch → main → /(root) → Save.
-- Endereço previsto após ativação: `https://devdrakomanico.github.io/Devdrakomanico/`. A disponibilidade do site depende da configuração de Pages e ainda não foi confirmada.
+**Em preparação para o lançamento público.**
 
 ## 👾 Identidade
 
