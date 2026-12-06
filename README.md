@@ -16,6 +16,15 @@
 
 ---
 
+## 🔮 Santuário Digital | Portfólio web
+
+A versão 2.4 inclui um portfólio estático bilíngue, responsivo, com filtros de projetos, identidade visual e navegação por teclado.
+
+- [Código do portfólio](index.html)
+- Para executar localmente: clone o repositório e abra `index.html` no navegador.
+- Para publicação gratuita: Settings → Pages → Deploy from a branch → main → /(root) → Save.
+- Endereço previsto após ativação: `https://devdrakomanico.github.io/Devdrakomanico/`. A disponibilidade do site depende da configuração de Pages e ainda não foi confirmada.
+
 ## 👾 Identidade
 
 Sou desenvolvedor com formação em Ciência da Computação e pós-graduação concluída em Computação Forense e Segurança da Informação. Minha trajetória reúne desenvolvimento de software, suporte técnico, redes, infraestrutura e criação de experiências digitais.
