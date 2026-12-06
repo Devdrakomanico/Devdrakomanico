@@ -1,74 +1,99 @@
 <div align="center">
 
-<img src="./assets/drakomanico-banner.gif" alt="Drakomanico: GIF com cinco cenas alternando entre identidade, front-end, IA, jogos e Academy" width="100%" />
+<img src="./assets/drakomanico-banner.gif" alt="Drakomanico | Tecnologia, inteligência artificial e criação digital" width="100%" />
 
-### 🐉 Desenvolvedor por profissão. Criador por paixão.
+# 🐉 DRAKOMANICO
 
-**Front-end** · **Inteligência Artificial** · **Automação** · **Desenvolvimento de Jogos**
+### Desenvolvedor multidisciplinar | Tecnologia, sistemas e inovação
 
-*Transformando ideias em aplicações, mundos digitais e experiências interativas.*
+**Software · Infraestrutura · Segurança · IA · Experiências digitais**
 
-<a href="https://github.com/Devdrakomanico/Drakomanico-Academy">📚 Explorar a Academy</a> &nbsp; • &nbsp;
-<a href="https://www.youtube.com/@drakomanico">🎮 Canal Drakomanico</a>
+*Programar é uma ferramenta. Desenvolver é transformar conhecimento em soluções.*
+
+[📚 Academy](https://github.com/Devdrakomanico/Drakomanico-Academy) · [🎮 YouTube](https://www.youtube.com/@drakomanico)
 
 </div>
 
 ---
 
-### 👾 Sobre mim
+## 👾 Identidade
 
-Sou um desenvolvedor brasileiro apaixonado por tecnologia, criação de interfaces, ferramentas de IA e jogos.
+Sou desenvolvedor com formação em Ciência da Computação e pós-graduação concluída em Computação Forense e Segurança da Informação. Minha trajetória reúne desenvolvimento de software, suporte técnico, redes, infraestrutura e criação de experiências digitais.
 
-Gosto de explorar **o desenvolvimento completo de um produto**: da ideia e do protótipo até a implementação, os testes e a evolução constante. Também gosto de experimentar com interfaces gamificadas, projetos criativos e novas maneiras de aproximar pessoas da tecnologia.
+Meu foco não se limita a uma linguagem: busco compreender o problema, escolher tecnologias adequadas, construir soluções, validar resultados e evoluir produtos.
 
-> **A programação é a ferramenta. Construir experiências é o objetivo.**
+## ⚙️ Arsenal tecnológico
 
-### ⚙️ Meu arsenal
+| Domínio | Conhecimentos e ferramentas |
+| :--- | :--- |
+| Front-end e interfaces | HTML, CSS, JavaScript, Bootstrap, fundamentos de interfaces responsivas |
+| Back-end | Java, Spring Boot, APIs, Python, PHP |
+| Redes e infraestrutura | TCP/IP, Wi-Fi, provisionamento de ONUs/ONTs, diagnóstico de conectividade |
+| Segurança da informação | Computação forense, fundamentos de cibersegurança e pentest |
+| Cloud e observabilidade | Fundamentos de AWS, Zabbix e Grafana |
+| Engenharia de software | Git, GitHub, testes automatizados, integração e versionamento |
+| Dados e mensageria | Fundamentos de arquitetura de dados, engenharia de dados e Kafka |
+| IA e criação digital | Desenvolvimento assistido por IA, automação, prototipagem e jogos 2D |
 
 <div align="center">
 
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-16111f?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" />
-<img alt="CSS3" src="https://img.shields.io/badge/CSS3-16111f?style=for-the-badge&amp;logo=css3&amp;logoColor=5f9afa" />
+<img alt="Java" src="https://img.shields.io/badge/Java-16111f?style=for-the-badge&amp;logo=openjdk&amp;logoColor=ED8B00" />
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-16111f?style=for-the-badge&amp;logo=springboot&amp;logoColor=6DB33F" />
+<img alt="Python" src="https://img.shields.io/badge/Python-16111f?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB" />
+<img alt="PHP" src="https://img.shields.io/badge/PHP-16111f?style=for-the-badge&amp;logo=php&amp;logoColor=777BB4" />
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-16111f?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" />
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-16111f?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" />
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-16111f?style=for-the-badge&amp;logo=css&amp;logoColor=5f9afa" />
 <img alt="Git" src="https://img.shields.io/badge/Git-16111f?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" />
 <img alt="GitHub" src="https://img.shields.io/badge/GitHub-16111f?style=for-the-badge&amp;logo=github&amp;logoColor=ffffff" />
+<img alt="Grafana" src="https://img.shields.io/badge/Grafana-16111f?style=for-the-badge&amp;logo=grafana&amp;logoColor=F46800" />
+<img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-16111f?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=7952B3" />
 
 </div>
 
-**Explorando:** desenvolvimento front-end, integração de sistemas, automação com IA, experiência do usuário e desenvolvimento de jogos.
+## 🛡️ Formação e experiência
 
-### 🚀 Projetos e missões
+- **Bacharelado em Ciência da Computação.**
+- **Pós-graduação em Computação Forense e Segurança da Informação.**
+- Experiência profissional em suporte técnico, redes e resolução de problemas de infraestrutura.
+- Experiência de estágio em desenvolvimento backend com Java e Spring Boot.
+- Atuação em desenvolvimento de interfaces e evolução de sistemas.
+- Estudos complementares em cloud, segurança, monitoramento, desenvolvimento web, testes e dados.
 
-| Projeto | O que é | Situação |
-| --- | --- | --- |
-| **[🐉 Drakomanico Academy](https://github.com/Devdrakomanico/Drakomanico-Academy)** | Plataforma educacional gamificada, com conteúdos, níveis, vídeos e desafios para aprender desenvolvimento. | 🟢 Repositório público, em evolução |
-| **⚔️ Templários Kombat** | Projeto pessoal de jogo de luta 2D com personagens, animações e modos de combate. | 🟡 Em desenvolvimento |
-| **🌌 Crônicas da Ruptura** | Experimentos com RPG cooperativo, progressão e combate em Minecraft. | 🟣 Laboratório criativo |
+## 🚀 Laboratório de projetos
 
-<sub>As missões sem link ainda não têm repositório público destacado neste perfil.</sub>
+| Projeto | Proposta | Estado |
+| :--- | :--- | :--- |
+| [🐉 Drakomanico Academy](https://github.com/Devdrakomanico/Drakomanico-Academy) | Educação tecnológica gamificada: trilhas, desafios e desenvolvimento assistido por IA. | Em evolução |
+| ⚔️ Templários Kombat | Jogo de luta 2D para navegador, com personagens, animações e sistemas de combate. | Em desenvolvimento |
+| 🌌 Crônicas da Ruptura | Modpack experimental de RPG cooperativo, combate e progressão em Minecraft. | Laboratório criativo |
+| 🌐 Drakomanico Hub | Conceito de central de conteúdo, integração de plataformas e comunidade. | Planejamento |
 
-### 🧪 Como eu trabalho
+## 🧪 Minha metodologia
 
 ```text
-[01] IDEIA        ━━► explorar, pesquisar e planejar
-[02] PROTÓTIPO    ━━► desenhar interfaces e validar conceitos
-[03] BUILD        ━━► implementar, integrar e testar
-[04] EVOLUÇÃO     ━━► revisar, versionar e melhorar
+01  INVESTIGAR    → entender o problema e seus requisitos
+02  PROJETAR      → arquitetura, interfaces e estratégia
+03  CONSTRUIR     → implementação e integração
+04  VALIDAR      → testes, segurança e experiência
+05  EVOLUIR      → feedback, versionamento e melhoria contínua
 ```
 
-### 🎯 Missão atual
+Utilizo IA como ferramenta de colaboração e aceleração, com revisão humana, validação técnica e responsabilidade sobre as decisões de desenvolvimento.
 
-- 📚 Evoluir a **Drakomanico Academy** e sua experiência de aprendizado gamificada.
-- 💻 Aprimorar meus conhecimentos em **front-end e desenvolvimento de sistemas**.
-- 🤖 Explorar o uso de **IA e automação** nos processos de criação.
-- 🎮 Criar projetos próprios que unam **tecnologia, design e jogos**.
+## 🎯 Missões atuais
+
+- Construir produtos e experiências interativas.
+- Evoluir conhecimentos em desenvolvimento de sistemas, infraestrutura e segurança.
+- Explorar automação e fluxos de trabalho assistidos por IA.
+- Compartilhar conhecimento através de projetos educacionais e criativos.
 
 ---
 
 <div align="center">
 
-**`> Criatividade é o começo. Código transforma a ideia em realidade.`**
+**`> Não me defino por uma linguagem. Me defino pelo que consigo construir.`**
 
-🐉 **DRAKOMANICO** · Brasil
+🐉 **DRAKOMANICO**
 
 </div>
