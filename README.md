@@ -70,14 +70,19 @@ Meu foco não se limita a uma linguagem: busco compreender o problema, escolher 
 
 **Estudos complementares:** AWS, cibersegurança, pentest com Python, Zabbix, Grafana, testes automatizados, PHP, Django, arquitetura de dados e Kafka. Esses estudos complementam minha experiência prática e não implicam certificações ou domínio avançado em todas as ferramentas.
 
-## 🚀 Laboratório de projetos
+## 🔥 A Forja dos Projetos
 
-| Projeto | Proposta | Estado |
+Cada projeto é uma demonstração de conhecimentos aplicados. O portfólio distingue protótipos, laboratórios, versões em desenvolvimento e entregas validadas.
+
+| Projeto | Competências demonstradas | Estado |
 | :--- | :--- | :--- |
-| [🐉 Drakomanico Academy](https://github.com/Devdrakomanico/Drakomanico-Academy) | Educação tecnológica gamificada: trilhas, desafios e desenvolvimento assistido por IA. | Em evolução |
-| ⚔️ Templários Kombat | Jogo de luta 2D para navegador, com personagens, animações e sistemas de combate. | Em desenvolvimento |
-| 🌌 Crônicas da Ruptura | Modpack experimental de RPG cooperativo, combate e progressão em Minecraft. | Laboratório criativo |
-| 🌐 Drakomanico Hub | Conceito de central de conteúdo, integração de plataformas e comunidade. | Planejamento |
+| [🐉 Drakomanico Academy](https://github.com/Devdrakomanico/Drakomanico-Academy) | Front-end, gamificação, persistência local e design de aprendizagem | Alfa 2.0 |
+| [🌌 DIMENSIONAL — Crônicas da Ruptura](https://github.com/Devdrakomanico/Dimensions-Modpack) | Java, Forge, arquitetura modular, integração de mods e testes | Alpha / laboratório Beta |
+| ⚔️ Templários Kombat | Jogos 2D, sprites, lógica de combate, servidor local e rede | Desenvolvimento privado |
+| [🏰 Kingdoms Modpack](https://github.com/Devdrakomanico/Kingdoms-Modpack) | Projeto reservado, escopo a documentar | Inicial |
+| 🌐 Drakomanico Hub | Estratégia de integração de plataformas e comunidade | Planejamento |
+
+**Critérios da Forja:** propósito claro, tecnologias e decisões documentadas, instruções reproduzíveis quando disponíveis, estado real do projeto e limites conhecidos. Repositórios privados permanecem privados.
 
 ## 🧪 Minha metodologia
 
