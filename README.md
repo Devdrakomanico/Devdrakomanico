@@ -24,6 +24,11 @@ Meu foco não se limita a uma linguagem: busco compreender o problema, escolher 
 
 ## ⚙️ Arsenal tecnológico
 
+<div align="center">
+<img src="./assets/arsenal-drakomanico.svg" alt="Arsenal do Desenvolvedor: software, infraestrutura, segurança, IA, jogos e educação" width="100%" />
+</div>
+
+
 | Domínio | Conhecimentos e ferramentas |
 | :--- | :--- |
 | Front-end e interfaces | HTML, CSS, JavaScript, Bootstrap, fundamentos de interfaces responsivas |
@@ -53,12 +58,17 @@ Meu foco não se limita a uma linguagem: busco compreender o problema, escolher 
 
 ## 🛡️ Formação e experiência
 
-- **Bacharelado em Ciência da Computação.**
-- **Pós-graduação em Computação Forense e Segurança da Informação.**
-- Experiência profissional em suporte técnico, redes e resolução de problemas de infraestrutura.
-- Experiência de estágio em desenvolvimento backend com Java e Spring Boot.
-- Atuação em desenvolvimento de interfaces e evolução de sistemas.
-- Estudos complementares em cloud, segurança, monitoramento, desenvolvimento web, testes e dados.
+**Formação acadêmica:** Bacharelado em Ciência da Computação e pós-graduação concluída em Computação Forense e Segurança da Informação.
+
+| Experiência prática | Atividades |
+| :--- | :--- |
+| Desenvolvimento de interfaces | Evolução de sistemas, interfaces mobile e fluxos de usuário. |
+| Back-end | Experiência de estágio com desenvolvimento de APIs em Java e Spring Boot. |
+| Suporte técnico e redes | Diagnóstico de falhas, configuração de equipamentos e atendimento remoto e presencial. |
+| Infraestrutura | Provisionamento de ONUs/ONTs, otimização de Wi-Fi e análise de conectividade. |
+| Projetos independentes | Prototipagem de jogos, educação gamificada e colaboração com IA. |
+
+**Estudos complementares:** AWS, cibersegurança, pentest com Python, Zabbix, Grafana, testes automatizados, PHP, Django, arquitetura de dados e Kafka. Esses estudos complementam minha experiência prática e não implicam certificações ou domínio avançado em todas as ferramentas.
 
 ## 🚀 Laboratório de projetos
 
@@ -87,6 +97,12 @@ Utilizo IA como ferramenta de colaboração e aceleração, com revisão humana,
 - Evoluir conhecimentos em desenvolvimento de sistemas, infraestrutura e segurança.
 - Explorar automação e fluxos de trabalho assistidos por IA.
 - Compartilhar conhecimento através de projetos educacionais e criativos.
+
+## 🌐 Contatos e comunidade
+
+[GitHub](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico)
+
+Para conversar sobre projetos, utilize os canais públicos da marca.
 
 ---
 
